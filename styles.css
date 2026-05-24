@@ -140,7 +140,7 @@ a {
 }
 
 .section {
-  padding: 76px 0;
+  padding: 64px 0;
 }
 
 .section-grid {
@@ -151,8 +151,8 @@ a {
 }
 
 .hero {
-  min-height: calc(100vh - 140px);
-  padding: 10px 0 62px;
+  min-height: auto;
+  padding: 96px 0 88px;
 }
 
 .eyebrow,
@@ -327,7 +327,7 @@ a {
   grid-template-columns: 0.72fr 1fr;
   gap: 38px;
   align-items: center;
-  margin: 0 0 36px;
+  margin: 0 0 18px;
   padding: 34px 38px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
@@ -761,7 +761,7 @@ blockquote {
   }
 
   .section {
-    padding: 54px 0;
+    padding: 50px 0;
   }
 
   .family-card,
